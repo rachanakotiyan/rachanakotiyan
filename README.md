@@ -9,21 +9,19 @@
 ### **>_ whoami**
 
 ```text
-> about.txt
-
   I'm a third-year Computer Science student at UVCE, Bengaluru, with a CGPA of 9.38 and a
   deep curiosity about how things work under the hood - from low-level mechanics to scalable
   system architecture.
 
   I enjoy bringing a creative edge to building full-stack applications, experimenting with
   Generative AI, and exploring cloud-based systems.
-
+  
   Alongside co-authoring an IEEE-recognized paper on interpretable machine learning, I serve
   as the Computer Society Secretary at IEEE UVCE, bringing together technology, ideas, and
   community.
 ```
 
-<p align="center">· · · ✦ · · ·</p>
+<div align="center"><sub>· · · ✦ · · ·</sub></div>
 
 ### **>_ ./tech_stack**
 
@@ -52,7 +50,7 @@
   <img src="https://img.shields.io/badge/Illustrator-3F2548?style=flat-square&logo=adobeillustrator&logoColor=C8C793" alt="Adobe Illustrator" />
 </p>
 
-<p align="center">· · · ✦ · · ·</p>
+<div align="center"><sub>· · · ✦ · · ·</sub></div>
 
 ### **>_ ./connect**
 
@@ -67,7 +65,7 @@
   <img src="https://komarev.com/ghpvc/?username=rachanakotiyan&label=VISITORS&style=flat-square&color=7C679E" alt="Profile Visitors" />
 </p>
 
-<p align="center">· · · ✦ · · ·</p>
+<div align="center"><sub>· · · ✦ · · ·</sub></div>
 
 ### **>_ ./koi_pond**
 
