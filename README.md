@@ -6,11 +6,29 @@
 
 <br/>
 
-## ✦ about
+### >_ whoami
 
-I'm a third-year Computer Science student at UVCE, Bengaluru, with a CGPA of 9.38 and a deep curiosity about how things work under the hood - from low-level mechanics to scalable system architecture. I enjoy bringing a creative edge to building full-stack applications, experimenting with Generative AI, and exploring cloud-based systems. Alongside co-authoring an IEEE-recognized paper on interpretable machine learning, I serve as the Computer Society Secretary at IEEE UVCE, bringing together technology, ideas, and community.
+```text
+> about.txt
 
-## ✦ skills
+  I'm a third-year Computer Science student at UVCE,
+  Bengaluru, with a CGPA of 9.38 and a deep curiosity
+  about how things work under the hood - from low-level
+  mechanics to scalable system architecture.
+
+  I enjoy bringing a creative edge to building full-stack
+  applications, experimenting with Generative AI, and
+  exploring cloud-based systems.
+
+  Alongside co-authoring an IEEE-recognized paper on
+  interpretable machine learning, I serve as the Computer
+  Society Secretary at IEEE UVCE, bringing together
+  technology, ideas, and community.
+```
+
+<p align="center">· · · ✦ · · ·</p>
+
+### >_ ./tech_stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3F2548?style=flat-square&logo=python&logoColor=C8C793" alt="Python" />
@@ -37,20 +55,24 @@ I'm a third-year Computer Science student at UVCE, Bengaluru, with a CGPA of 9.3
   <img src="https://img.shields.io/badge/Illustrator-3F2548?style=flat-square&logo=adobeillustrator&logoColor=C8C793" alt="Adobe Illustrator" />
 </p>
 
+<p align="center">· · · ✦ · · ·</p>
 
-## ✦ find me
+### >_ ./connect
 
 <p align="center">
   <a href="YOUR-LINKEDIN-URL"><img src="https://img.shields.io/badge/LinkedIn-35369C?style=flat-square&logoColor=C8C793" alt="LinkedIn" /></a>
   <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-35369C?style=flat-square&logo=gmail&logoColor=C8C793" alt="Email" /></a>
   <a href="YOUR-SUBSTACK-URL"><img src="https://img.shields.io/badge/Substack-35369C?style=flat-square&logo=substack&logoColor=C8C793" alt="Substack" /></a>
+  <a href="YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/Portfolio-35369C?style=flat-square&logoColor=C8C793" alt="Portfolio" /></a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=rachanakotiyan&label=VISITORS&style=flat-square&color=7C679E" alt="Profile Visitors" />
 </p>
 
-## ✦ koi pond
+<p align="center">· · · ✦ · · ·</p>
+
+### >_ ./koi_pond
 
 <div align="center">
 
