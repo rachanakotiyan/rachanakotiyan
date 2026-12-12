@@ -28,7 +28,7 @@
 
 ## ✦ skills
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3F2548?style=flat-square&logo=python&logoColor=C8C793" alt="Python" />
   <img src="https://img.shields.io/badge/JavaScript-3F2548?style=flat-square&logo=javascript&logoColor=C8C793" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-3F2548?style=flat-square&logo=typescript&logoColor=C8C793" alt="TypeScript" />
@@ -58,7 +58,7 @@
 
 ## ✦ find me
 
-<p>
+<p align="center">
   <a href="https://github.com/YOUR-USERNAME"><img src="https://img.shields.io/badge/GitHub-35369C?style=flat-square&logo=github&logoColor=C8C793" alt="GitHub" /></a>
   <a href="https://linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-35369C?style=flat-square&logoColor=C8C793" alt="LinkedIn" /></a>
   <a href="https://x.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/X-35369C?style=flat-square&logo=x&logoColor=C8C793" alt="X" /></a>
