@@ -35,7 +35,7 @@
   <line x1="28" y1="148" x2="872" y2="148" stroke="#C8C793" stroke-opacity="0.45" stroke-dasharray="2 5"/>
 
   <!-- main text -->
-  <text x="40" y="92" font-family="'Courier New', Courier, monospace" font-size="38" font-weight="bold" fill="#C8C793">&gt; hi, i'm YOUR NAME</text>
+  <text x="40" y="92" font-family="'Courier New', Courier, monospace" font-size="38" font-weight="bold" fill="#C8C793">&gt; hi, i'm rachanakotiyan</text>
   <rect x="40" y="100" width="22" height="5" fill="#C8C793">
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
