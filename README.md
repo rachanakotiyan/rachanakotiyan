@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Hi, I'm YOUR NAME" width="100%" />
+<img src="banner.svg" alt="Hi, I'm rachanakotiyan" width="100%" />
 
 </div>
 
