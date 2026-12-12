@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="hi, i'm rachanakotiyan" width="60%" />
+<img src="banner.svg" alt="hi, i'm rachanakotiyan" width="125%" />
 
 </div>
 
