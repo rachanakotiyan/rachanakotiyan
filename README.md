@@ -9,16 +9,20 @@
 ### **>_ whoami**
 
 ```text
-  I'm a third-year Computer Science student at UVCE, Bengaluru, with a CGPA of 9.38 and a
-  deep curiosity about how things work under the hood - from low-level mechanics to scalable
-  system architecture.
-
-  I enjoy bringing a creative edge to building full-stack applications, experimenting with
-  Generative AI, and exploring cloud-based systems.
-  
-  Alongside co-authoring an IEEE-recognized paper on interpretable machine learning, I serve
-  as the Computer Society Secretary at IEEE UVCE, bringing together technology, ideas, and
-  community.
+                                                                 .-----------.
+  I'm a third-year Computer Science student at UVCE,             | .-------. |
+  Bengaluru, with a CGPA of 9.38 and a deep curiosity about      | | >_    | |
+  how things work under the hood - from low-level mechanics      | | hi :) | |
+  to scalable system architecture.                               | '-------' |
+                                                                 |  o   [==] |
+  I enjoy bringing a creative edge to building full-stack        '-----------'
+  applications, experimenting with Generative AI, and              /_______\
+  exploring cloud-based systems.                                .-------------.
+                                                                |[][][][][][] |
+  Alongside co-authoring an IEEE-recognized paper on            |  [_______]  |
+  interpretable machine learning, I serve as the Computer       '-------------'
+  Society Secretary at IEEE UVCE, bringing together
+  technology, ideas, and community.
 ```
 
 <div align="center"><sub>· · · ✦ · · ·</sub></div>
