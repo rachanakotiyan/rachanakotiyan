@@ -6,29 +6,19 @@
 
 <br/>
 
-### >_ whoami
+### **>_ whoami**
 
-```text
-> about.txt
-
-  I'm a third-year Computer Science student at UVCE,
-  Bengaluru, with a CGPA of 9.38 and a deep curiosity
-  about how things work under the hood - from low-level
-  mechanics to scalable system architecture.
-
-  I enjoy bringing a creative edge to building full-stack
-  applications, experimenting with Generative AI, and
-  exploring cloud-based systems.
-
-  Alongside co-authoring an IEEE-recognized paper on
-  interpretable machine learning, I serve as the Computer
-  Society Secretary at IEEE UVCE, bringing together
-  technology, ideas, and community.
-```
+> **> about.txt**
+>
+> I'm a third-year Computer Science student at UVCE, Bengaluru, with a CGPA of 9.38 and a deep curiosity about how things work under the hood - from low-level mechanics to scalable system architecture.
+>
+> I enjoy bringing a creative edge to building full-stack applications, experimenting with Generative AI, and exploring cloud-based systems.
+>
+> Alongside co-authoring an IEEE-recognized paper on interpretable machine learning, I serve as the Computer Society Secretary at IEEE UVCE, bringing together technology, ideas, and community.
 
 <p align="center">· · · ✦ · · ·</p>
 
-### >_ ./tech_stack
+### **>_ ./tech_stack**
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3F2548?style=flat-square&logo=python&logoColor=C8C793" alt="Python" />
@@ -57,7 +47,7 @@
 
 <p align="center">· · · ✦ · · ·</p>
 
-### >_ ./connect
+### **>_ ./connect**
 
 <p align="center">
   <a href="YOUR-LINKEDIN-URL"><img src="https://img.shields.io/badge/LinkedIn-35369C?style=flat-square&logoColor=C8C793" alt="LinkedIn" /></a>
@@ -72,7 +62,7 @@
 
 <p align="center">· · · ✦ · · ·</p>
 
-### >_ ./koi_pond
+### **>_ ./koi_pond**
 
 <div align="center">
 
