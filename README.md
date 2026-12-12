@@ -4,25 +4,20 @@
 
 </div>
 
-<br/>
 
 ### **>_ whoami**
 
 ```text
-                                                                 .-----------.
-  I'm a third-year Computer Science student at UVCE,             | .-------. |
-  Bengaluru, with a CGPA of 9.38 and a deep curiosity about      | | >_    | |
-  how things work under the hood - from low-level mechanics      | | hi :) | |
-  to scalable system architecture.                               | '-------' |
-                                                                 |  o   [==] |
-  I enjoy bringing a creative edge to building full-stack        '-----------'
-  applications, experimenting with Generative AI, and              /_______\
-  exploring cloud-based systems.                                .-------------.
-                                                                |[][][][][][] |
-  Alongside co-authoring an IEEE-recognized paper on            |  [_______]  |
-  interpretable machine learning, I serve as the Computer       '-------------'
-  Society Secretary at IEEE UVCE, bringing together
-  technology, ideas, and community.
+I'm a third-year Computer Science student at UVCE, Bengaluru, with a CGPA of 9.38 and a deep
+curiosity about how things work under the hood - from low-level mechanics to scalable system
+architecture.
+
+I enjoy bringing a creative edge to building full-stack applications, experimenting with
+Generative AI, and exploring cloud-based systems.
+
+Alongside co-authoring an IEEE-recognized paper on interpretable machine learning, I serve as
+the Computer Society Secretary at IEEE UVCE, bringing together technology, ideas, and
+community.
 ```
 
 <div align="center"><sub>· · · ✦ · · ·</sub></div>
@@ -59,7 +54,7 @@
 ### **>_ ./connect**
 
 <p align="center">
-  <a href="www.linkedin.com/in/rachana-kotiyan-b92b99368"><img src="https://img.shields.io/badge/LinkedIn-35369C?style=flat-square&logoColor=C8C793" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/rachana-kotiyan-b92b99368"><img src="https://img.shields.io/badge/LinkedIn-35369C?style=flat-square&logoColor=C8C793" alt="LinkedIn" /></a>
   <a href="mailto:rachanakotiyan19@gmail.com"><img src="https://img.shields.io/badge/Email-35369C?style=flat-square&logo=gmail&logoColor=C8C793" alt="Email" /></a>
   <a href="https://substack.com/@rachanakotiyan"><img src="https://img.shields.io/badge/Substack-35369C?style=flat-square&logo=substack&logoColor=C8C793" alt="Substack" /></a>
   <a href="YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/Portfolio-35369C?style=flat-square&logoColor=C8C793" alt="Portfolio" /></a>
@@ -76,13 +71,6 @@
 <div align="center">
 
 <img src="koi/koi.gif" width="256" alt="My koi, redrawn every night from my GitHub activity" />
-
-<sub>&gt; koi.exe: redrawn nightly from my activity · made with <a href="https://github.com/yalongwastaken/git-koi">git-koi</a> by <a href="https://github.com/yalongwastaken">@yalongwastaken</a></sub>
-
+<sub>&gt; a little pond, powered by commits from my GitHub Activity</sub>
 </div>
 
-<br/>
-
-<div align="center">
-<sub>✦ thanks for stopping by ✦</sub>
-</div>
