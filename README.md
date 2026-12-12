@@ -8,6 +8,10 @@
 
 ### >_ whoami
 
+<table>
+<tr>
+<td valign="top">
+
 ```text
 > about.txt
 
@@ -25,6 +29,15 @@
   Society Secretary at IEEE UVCE, bringing together
   technology, ideas, and community.
 ```
+
+</td>
+<td valign="top">
+
+<img src="computer-ascii.svg" width="260" alt="ASCII art of a retro computer" />
+
+</td>
+</tr>
+</table>
 
 <p align="center">· · · ✦ · · ·</p>
 
