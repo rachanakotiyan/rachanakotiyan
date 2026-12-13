@@ -50,7 +50,7 @@ community.
   <a href="https://www.linkedin.com/in/rachana-kotiyan-b92b99368"><img src="https://img.shields.io/badge/LinkedIn-35369C?style=flat-square&logoColor=C8C793" alt="LinkedIn" /></a>
   <a href="mailto:rachanakotiyan19@gmail.com"><img src="https://img.shields.io/badge/Email-35369C?style=flat-square&logo=gmail&logoColor=C8C793" alt="Email" /></a>
   <a href="https://substack.com/@rachanakotiyan"><img src="https://img.shields.io/badge/Substack-35369C?style=flat-square&logo=substack&logoColor=C8C793" alt="Substack" /></a>
-  <a href="YOUR-PORTFOLIO-URL"><img src="https://img.shields.io/badge/Portfolio-35369C?style=flat-square&logoColor=C8C793" alt="Portfolio" /></a>
+  <a href="https://rachanakotiyan-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-35369C?style=flat-square&logoColor=C8C793" alt="Portfolio" /></a>
   <br />
   <img src="https://komarev.com/ghpvc/?username=rachanakotiyan&label=VISITORS&style=flat-square&color=7C679E" alt="Profile Visitors" />
 </p>
