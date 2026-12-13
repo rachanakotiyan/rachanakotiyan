@@ -62,4 +62,5 @@ community.
 <div align="center">
 <sub>&gt; a little pond, powered by commits from my GitHub Activity</sub><br />
 <img src="koi/koi.gif" width="256" alt="My koi, redrawn every night from my GitHub activity" />
+<!-- koi: generated with git-koi by yalongwastaken (https://github.com/yalongwastaken/git-koi), MIT licensed -->
 </div>
