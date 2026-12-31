@@ -5,7 +5,7 @@
 ### **>_ whoami**
 
 ```text
-I'm a third-year Computer Science student at UVCE, Bengaluru, with a CGPA of 9.38 and a deep
+I'm a third-year Computer Science student at UVCE, Bengaluru, with a CGPA of 9.47 and a deep
 curiosity about how things work under the hood - from low-level mechanics to scalable system
 architecture.
 
